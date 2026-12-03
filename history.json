@@ -1,5 +1,5 @@
 {
- "_last_sent": "2026-11-19",
+ "_last_sent": "2026-12-03",
  "_offset": 0,
  "log": [
   {
@@ -1777,6 +1777,62 @@
    "key": "Geografia - Paludi di Pinsk",
    "title": "Il bacino di Pripjat",
    "recap": "Le Paludi di Pinsk occupano un'area di 47.000 km² nel bacino del Pripjat, formatesi dopo la glaciazione Vistoliana. La loro conformazione piatta e l'idrologia lentica hanno creato una barriera geografica naturale tra Bielorussia e Ucraina, distinguendosi come una delle più grandi aree umide incontaminate d'Europa."
+  },
+  {
+   "id": "20261203-let",
+   "date": "2026-12-03",
+   "cat": "letteratura",
+   "key": "Lem - Memorie di un astronauta",
+   "title": "Stanisław Lem - Memorie di un astronauta",
+   "recap": "Stanisław Lem, nel 1964, usa la figura di Ijon Tichy per esplorare le aporie del viaggio spaziale in un contesto di rigore scientifico e ironia filosofica. L'opera mette in discussione la capacità umana di comprendere l'ignoto, evidenziando i limiti strutturali della nostra logica di fronte a paradossi temporali."
+  },
+  {
+   "id": "20261203-sto",
+   "date": "2026-12-03",
+   "cat": "storia",
+   "key": "Missione Tensho - 1582",
+   "title": "La missione Tenshō",
+   "recap": "Tra il 1582 e il 1590, la missione Tenshō portò quattro giovani aristocratici giapponesi a visitare le corti di Lisbona, Madrid e Roma. Organizzata dal gesuita Alessandro Valignano, la spedizione segnò il primo contatto diplomatico formale tra il Giappone e l'Europa, venendo però vanificata dal successivo isolazionismo nipponico."
+  },
+  {
+   "id": "20261203-sci",
+   "date": "2026-12-03",
+   "cat": "scienze",
+   "key": "Einstein - Tempo proprio fotonico",
+   "title": "Il paradosso del tempo di viaggio fotonico",
+   "recap": "Secondo la relatività ristretta, il tempo proprio per un fotone è nullo. Ciò implica che, sebbene per un osservatore esterno la luce impieghi tempi astronomici per percorrere le distanze, per il fotone stesso l'emissione e l'assorbimento sono eventi simultanei nello spaziotempo di Minkowski."
+  },
+  {
+   "id": "20261203-ing",
+   "date": "2026-12-03",
+   "cat": "ingegneria",
+   "key": "Boston Light - 1716",
+   "title": "Il faro di Boston",
+   "recap": "Costruito nel 1716, il Boston Light rappresenta la prima infrastruttura di segnalazione luminosa permanente negli attuali Stati Uniti. La sua resilienza è stata garantita dalla ricostruzione del 1783, che ha permesso alla struttura di resistere fino ai giorni nostri. Il progetto ha stabilito un modello di finanziamento tramite pedaggio marittimo, essenziale per la sicurezza della navigazione coloniale."
+  },
+  {
+   "id": "20261203-par",
+   "date": "2026-12-03",
+   "cat": "parole",
+   "key": "Vagabondaggio - Peregrinatio - Anabasi",
+   "title": "Vagabondaggio, Peregrinatio, Anabasi",
+   "recap": "Vagabondaggio indica il moto senza meta derivato dal latino vagari. La peregrinatio identifica l'attraversamento di territori estranei con valenza spirituale, mentre l'anabasi, termine reso celebre da Senofonte nel 400 a.C., designa la risalita impervia verso l'interno."
+  },
+  {
+   "id": "20261203-nat",
+   "date": "2026-12-03",
+   "cat": "natura",
+   "key": "Shubin - Tiktaalik",
+   "title": "Tiktaalik roseae",
+   "recap": "Il Tiktaalik roseae è un fossile del Devoniano (375 milioni di anni fa) che documenta il passaggio dai pesci ai tetrapodi. Scoperto nel 2004 da Neil Shubin, possiede pinne con ossa articolate simili a arti e un collo mobile, adattamenti che hanno permesso ai vertebrati di iniziare a sostenersi fuori dall'acqua."
+  },
+  {
+   "id": "20261203-geo",
+   "date": "2026-12-03",
+   "cat": "geografia",
+   "key": "India - Kuttanad",
+   "title": "La depressione di Kuttanad",
+   "recap": "Kuttanad è un delta nel Kerala, India, situato fino a 2.2 metri sotto il livello del mare. Attraverso un complesso sistema di canali e polder, simile a quello dei Paesi Bassi, gli agricoltori coltivano riso in una depressione idrica gestita artificialmente, un sito protetto dalla FAO per la sua unicità tecnica e storica."
   }
  ],
  "ratings": {}
